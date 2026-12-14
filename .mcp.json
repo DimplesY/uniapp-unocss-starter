@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uni-doc": {
+      "command": "npx",
+      "args": ["-y", "@uni-helper/mcp"]
+    }
+  }
+}

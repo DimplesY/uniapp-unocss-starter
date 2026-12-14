@@ -1,0 +1,10 @@
+---
+description: uni-app + Vue 3 + TypeScript + UnoCSS 项目约定
+alwaysApply: true
+---
+
+项目约定全文在仓库根目录 `AGENTS.md`，动手前先读。
+
+最常见的三个坑：页面要在 `src/pages.json` 注册；只用 uni 组件和 `uni.*` API；样式用 UnoCSS + rpx。
+
+改完跑 `pnpm verify`。

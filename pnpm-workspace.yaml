@@ -1,6 +1,11 @@
+minimumReleaseAgeExcludePrune: true
+trustPolicy: no-downgrade
+shellEmulator: true
+
 onlyBuiltDependencies:
   - '@uni-helper/unocss-preset-uni'
   - core-js
+  - core-js-pure
   - esbuild
   - simple-git-hooks
   - vue-demi

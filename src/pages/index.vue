@@ -4,6 +4,10 @@ import { useCounterStore } from '@/stores/counter'
 
 const counterStore = useCounterStore()
 const { count } = storeToRefs(counterStore)
+
+function openChat() {
+  uni.navigateTo({ url: '/pages/chat' })
+}
 </script>
 
 <template>
@@ -12,6 +16,12 @@ const { count } = storeToRefs(counterStore)
     <div class="text-50rpx" @click="counterStore.increment">
       {{ count }}
     </div>
+    <view
+      class="mt-40rpx rounded-40rpx bg-[#ff6b00] px-40rpx py-20rpx text-28rpx text-white"
+      @click="openChat"
+    >
+      打开 AI 对话
+    </view>
   </view>
 </template>
 

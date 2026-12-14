@@ -12,6 +12,11 @@ node_modules
 dist
 *.local
 
+# 环境变量（含 API Key），只提交 .env.example
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .idea
 *.suo
